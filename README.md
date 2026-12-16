@@ -49,14 +49,12 @@ Yes, it is designed to be addictive. The point is that the thing you get addicte
 
 ## Get it: use online or download
 
-> Replace `YOUR-USERNAME` with your GitHub username and `goalxp` with your repository name if different.
-
 ### Option 1: use it online (GitHub Pages)
 
 | Version | Link |
 |---|---|
-| GoalXP (game style) | `https://YOUR-USERNAME.github.io/goalxp/` |
-| GoalXP (Minimalist) | `https://YOUR-USERNAME.github.io/goalxp/minimalist/` |
+| GoalXP (game style) | `https://shaazkudchiwala.github.io/goalxp/` |
+| GoalXP (Minimalist) | `https://shaazkudchiwala.github.io/goalxp/minimalist/` |
 
 Open it on your phone or computer. On a phone you can add it to your home screen from the browser menu ("Add to Home Screen") so it opens like an app.
 
@@ -66,8 +64,8 @@ Each version is one self-contained `.html` file. Download it, double-click it, a
 
 | Version | Direct download |
 |---|---|
-| GoalXP (game style) | `https://github.com/YOUR-USERNAME/goalxp/releases/latest/download/goalxp.html` |
-| GoalXP (Minimalist) | `https://github.com/YOUR-USERNAME/goalxp/releases/latest/download/goalxp-minimalist.html` |
+| GoalXP (game style) | `https://github.com/shaazkudchiwala/goalxp/releases/latest/download/goalxp.html` |
+| GoalXP (Minimalist) | `https://github.com/shaazkudchiwala/goalxp/releases/latest/download/goalxp-minimalist-ui.html` |
 
 Or go to the [Releases page](../../releases/latest) and download from there.
 
@@ -372,26 +370,26 @@ Three tracks by Shaaz4U are built in:
 goalxp/
 ├── README.md                  ← this file
 ├── LICENSE                    ← MIT
-├── index.html                 ← GoalXP (game style)  → https://YOUR-USERNAME.github.io/goalxp/
+├── index.html                 ← GoalXP (game style)  → https://shaazkudchiwala.github.io/goalxp/
 └── minimalist/
-    └── index.html             ← GoalXP (Minimalist)  → https://YOUR-USERNAME.github.io/goalxp/minimalist/
+    └── index.html             ← GoalXP (Minimalist)  → https://shaazkudchiwala.github.io/goalxp/minimalist/
 ```
 
 Release assets (attached on the Releases page, not stored in the repo):
 
 ```
 goalxp.html                    ← same file as index.html
-goalxp-minimalist.html         ← same file as minimalist/index.html
+goalxp-minimalist-ui.html         ← same file as minimalist/index.html
 ```
 
 ### Publishing steps (GitHub website, no command line needed)
 
 1. Create a new public repository named `goalxp`.
 2. **Add file → Upload files.** Upload `README.md`, `LICENSE` and `index.html` (the game-style file, renamed from `goalxp.html`). Commit.
-3. Upload the `minimalist` folder too: on the same **Upload files** page, drag the whole `minimalist` folder (containing `index.html`, the renamed `goalxp-minimalist.html`) into the drop area. Chrome, Edge and Firefox accept folders. The ready-made folder structure is in `goalxp-repo.zip`; unzip it and drag its contents in.
+3. Upload the `minimalist` folder too: on the same **Upload files** page, drag the whole `minimalist` folder (containing `index.html`, the renamed `goalxp-minimalist-ui.html`) into the drop area. Chrome, Edge and Firefox accept folders. The ready-made folder structure is in `goalxp-repo.zip`; unzip it and drag its contents in.
 4. **Settings → Pages**: under *Build and deployment* choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save. After a minute your links above go live.
-5. **Releases → Draft a new release**: tag `v1.0.0`, title `GoalXP v1.0.0`. Drag in `goalxp.html` and `goalxp-minimalist.html` as release assets. Publish. The `releases/latest/download/...` links in this README now work.
-6. Replace `YOUR-USERNAME` in this README with your username and commit.
+5. **Releases → Draft a new release**: tag `v1.0.0`, title `GoalXP v1.0.0`. Drag in `goalxp.html` and `goalxp-minimalist-ui.html` as release assets. Publish. The `releases/latest/download/...` links in this README now work.
+6. Replace `shaazkudchiwala` in this README with your username and commit.
 
 ---
 
