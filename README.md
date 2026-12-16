@@ -43,8 +43,6 @@ GoalXP is that idea. It takes the mechanics that make games habit-forming (ranks
 
 Yes, it is designed to be addictive. The point is that the thing you get addicted to is your own progress.
 
-**How it was made.** I designed the system: the ranks, the point values, the penalties, the shield, the weekly bonuses, the season rules. I did not write the code myself; I described what I wanted and built it together with [Claude](https://claude.ai) (an AI assistant made by Anthropic), checking and changing the rules until they felt fair. The design is mine; the code was written by Claude from my specification.
-
 **The one rule.** The game only works if the numbers are true. Only log time you really focused. Nobody is checking except you.
 
 ---
