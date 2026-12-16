@@ -428,7 +428,7 @@ goalxp-minimalist.html         ← same file as minimalist/index.html
 - **Design and idea:** the author of this repository.
 - **Code:** written by [Claude](https://claude.ai) (Anthropic) from the author's specification.
 - **Music:** the built-in tracks are by **Shaaz4U** and are **not** covered by the MIT licence. They are included so the app has a soundtrack. If you reuse or fork the code, please replace them with music you have the right to use.
-- **Code licence:** [MIT](LICENSE). Use it, change it, share it.
+- **Code licence:** [MIT](LICENSE). Use it, change it and share it.
 - GoalXP is an independent project. It is not affiliated with, endorsed by or connected to any game publisher.
 
 *Rookie today. Legendary in 30 days?*
